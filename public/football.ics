@@ -6,38 +6,20 @@ METHOD:PUBLISH
 X-WR-CALNAME:Selected Football Matches
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
-UID:efl-championship|west-ham-united|preston-north-end-fc|5htgqdtnsqnpfbgra9vaxppoezbewoi6j9ov3hkt@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261121T150000Z
-DTSTART:20261121T150000Z
-DTEND:20261121T170000Z
-SUMMARY:⚽ West Ham United – Preston North End FC
-DESCRIPTION:EFL Championship\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:premier-league|coventry-city|crystal-palace|0x5ad5x1ahgtpopyl3kdqleo4fmfsirfj5g6opex@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261121T150000Z
-DTSTART:20261121T150000Z
-DTEND:20261121T170000Z
-SUMMARY:⚽ Coventry City – Crystal Palace
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:la-liga|fc-barcelona|villarreal|ekrjck4uzabs0pyeymo6bcv3auazsuevc3daigzm@maak-agenda.nl@football-calendar-agent
+UID:la-liga|fc-barcelona|villarreal-(3-2)|ekrjck4uzabs0pyeymo6bcv3auazsuevc3daigzm@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261122T130000Z
 DTSTART:20261122T130000Z
 DTEND:20261122T150000Z
-SUMMARY:⚽ FC Barcelona – Villarreal
+SUMMARY:⚽ FC Barcelona – Villarreal (3-2)
 DESCRIPTION:La Liga\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:premier-league|liverpool|manchester-united|q697essd1hu6cqombi5zf28uoqn1hr3ddxt5ayx1@maak-agenda.nl@football-calendar-agent
+UID:premier-league|liverpool|manchester-united-(4-0)|q697essd1hu6cqombi5zf28uoqn1hr3ddxt5ayx1@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261122T163000Z
 DTSTART:20261122T163000Z
 DTEND:20261122T183000Z
-SUMMARY:⚽ Liverpool – Manchester United
+SUMMARY:⚽ Liverpool – Manchester United (4-0)
 DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
 STATUS:CONFIRMED
 END:VEVENT
@@ -92,7 +74,7 @@ DTSTAMP:20261128T130000Z
 DTSTART:20261128T130000Z
 DTEND:20261128T150000Z
 SUMMARY:⚽ Bnei Sakhnin – M. Haifa
-DESCRIPTION:Israeli Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
+DESCRIPTION:Israeli Premier League\\n📺 Sport 3\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
