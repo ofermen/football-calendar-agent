@@ -6,24 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Selected Football Matches
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
-UID:la-liga|fc-barcelona|villarreal-(3-2)|ekrjck4uzabs0pyeymo6bcv3auazsuevc3daigzm@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261122T130000Z
-DTSTART:20261122T130000Z
-DTEND:20261122T150000Z
-SUMMARY:⚽ FC Barcelona – Villarreal (3-2)
-DESCRIPTION:La Liga\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:premier-league|liverpool|manchester-united-(4-0)|q697essd1hu6cqombi5zf28uoqn1hr3ddxt5ayx1@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261122T163000Z
-DTSTART:20261122T163000Z
-DTEND:20261122T183000Z
-SUMMARY:⚽ Liverpool – Manchester United (4-0)
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:efl-championship|portsmouth-fc|west-ham-united|edaqzkorpnrdob5xkobrd14ylwl7d8vka3vaxatg@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261124T194500Z
 DTSTART:20261124T194500Z
@@ -267,21 +249,21 @@ DESCRIPTION:Israeli Premier League\\n📺 טרם פורסם\\nSource: https://ic
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:la-liga|malaga|fc-barcelona|eeamugxhpfymtsemwrrn72x6tqj2z8gjwfi3tkzm@maak-agenda.nl@football-calendar-agent
+DTSTAMP:20261212T173000Z
+DTSTART:20261212T173000Z
+DTEND:20261212T193000Z
+SUMMARY:⚽ Malaga – FC Barcelona
+DESCRIPTION:La Liga\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-league|crystal-palace|manchester-united|1xktfvim75pje9alrrwlamxbmjdw2eo0hytwiv5v@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261213T190000Z
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
 SUMMARY:⚽ Crystal Palace – Manchester United
 DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:la-liga|malaga|fc-barcelona|eeamugxhpfymtsemwrrn72x6tqj2z8gjwfi3tkzm@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261213T200000Z
-DTSTART:20261213T200000Z
-DTEND:20261213T220000Z
-SUMMARY:⚽ Malaga – FC Barcelona
-DESCRIPTION:La Liga\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
