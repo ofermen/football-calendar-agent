@@ -6,48 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Selected Football Matches
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
-UID:efl-championship|portsmouth-fc|west-ham-united|edaqzkorpnrdob5xkobrd14ylwl7d8vka3vaxatg@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261124T194500Z
-DTSTART:20261124T194500Z
-DTEND:20261124T214500Z
-SUMMARY:⚽ Portsmouth FC – West Ham United
-DESCRIPTION:EFL Championship\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:uefa-champions-league|sabah|fc-barcelona-[cl]|jar6g3qkowwnn8rychs1tls7pnsmxi3vzzzrnzmo@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261125T174500Z
-DTSTART:20261125T174500Z
-DTEND:20261125T194500Z
-SUMMARY:⚽ Sabah – FC Barcelona [CL]
-DESCRIPTION:UEFA Champions League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:uefa-champions-league|club-brugge-kv|liverpool-[cl]|oncou4q57cjs1mqoycsnw83fvuulnlqvqjvinhhb@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261125T200000Z
-DTSTART:20261125T200000Z
-DTEND:20261125T220000Z
-SUMMARY:⚽ Club Brugge KV – Liverpool [CL]
-DESCRIPTION:UEFA Champions League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:uefa-europa-league|beşiktaş|beer-sheva-[el]|1gfqx3108tzlaw7ghfqyi4t5cucdfpgu00hs6vb6@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261126T174500Z
-DTSTART:20261126T174500Z
-DTEND:20261126T194500Z
-SUMMARY:⚽ Beşiktaş – Beer Sheva [EL]
-DESCRIPTION:UEFA Europa League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/beer-sheva.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:uefa-europa-league|crystal-palace|real-sociedad-[el]|trqaqiekuu1kafnmljrqlr7b1a1laphpugyvo8wj@maak-agenda.nl@football-calendar-agent
+UID:premier-league|crystal-palace|real-sociedad-[el]-(2-1)|trqaqiekuu1kafnmljrqlr7b1a1laphpugyvo8wj@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261126T200000Z
 DTSTART:20261126T200000Z
 DTEND:20261126T220000Z
-SUMMARY:⚽ Crystal Palace – Real Sociedad [EL]
-DESCRIPTION:UEFA Europa League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
+SUMMARY:⚽ Crystal Palace – Real Sociedad [EL] (2-1)
+DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

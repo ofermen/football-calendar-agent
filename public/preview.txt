@@ -1,5 +1,5 @@
 === Crystal Palace ===
-26/11/2026 22:00 | Crystal Palace - Real Sociedad [EL] | UEFA Europa League | 📺 טרם פורסם
+26/11/2026 22:00 | Crystal Palace - Real Sociedad [EL] (2-1) | Premier League | 📺 טרם פורסם
 29/11/2026 16:05 | Crystal Palace - Hull City | Premier League | 📺 טרם פורסם
 02/12/2026 21:30 | Chelsea - Crystal Palace | Premier League | 📺 טרם פורסם
 05/12/2026 17:00 | Aston Villa - Crystal Palace | Premier League | 📺 טרם פורסם
@@ -34,7 +34,6 @@
 Total: 32
 
 === FC Barcelona ===
-25/11/2026 19:45 | Sabah - FC Barcelona [CL] | UEFA Champions League | 📺 טרם פורסם
 29/11/2026 17:15 | RC Deportivo - FC Barcelona | La Liga | 📺 טרם פורסם
 02/12/2026 22:30 | FC Barcelona - Atlético Madrid | La Liga | 📺 טרם פורסם
 05/12/2026 22:00 | FC Barcelona - Celta de Vigo | La Liga | 📺 טרם פורסם
@@ -64,17 +63,15 @@ Total: 32
 16/05/2027 21:00 | Real Sociedad - FC Barcelona | La Liga | 📺 טרם פורסם
 23/05/2027 21:00 | FC Barcelona - Malaga | La Liga | 📺 טרם פורסם
 30/05/2027 21:00 | Getafe - FC Barcelona | La Liga | 📺 טרם פורסם
-Total: 30
+Total: 29
 
 === Hapoel Be'er Sheva ===
-26/11/2026 19:45 | Beşiktaş - Beer Sheva [EL] | UEFA Europa League | 📺 טרם פורסם
 10/12/2026 19:45 | Beer Sheva - Juventus [EL] | UEFA Europa League | 📺 טרם פורסם
 21/01/2027 22:00 | Beer Sheva - Celta de Vigo [EL] | UEFA Europa League | 📺 טרם פורסם
 28/01/2027 22:00 | AFC Bournemouth - Beer Sheva [EL] | UEFA Europa League | 📺 טרם פורסם
-Total: 4
+Total: 3
 
 === Liverpool ===
-25/11/2026 22:00 | Club Brugge KV - Liverpool [CL] | UEFA Champions League | 📺 טרם פורסם
 29/11/2026 14:00 | Everton - Liverpool | Premier League | 📺 טרם פורסם
 02/12/2026 21:30 | Liverpool - Sunderland | Premier League | 📺 טרם פורסם
 05/12/2026 14:30 | Chelsea - Liverpool | Premier League | 📺 טרם פורסם
@@ -106,7 +103,7 @@ Total: 4
 15/05/2027 17:00 | Liverpool - Brentford FC | Premier League | 📺 טרם פורסם
 23/05/2027 17:00 | Brighton & Hove Albion FC - Liverpool | Premier League | 📺 טרם פורסם
 30/05/2027 18:00 | Liverpool - AFC Bournemouth | Premier League | 📺 טרם פורסם
-Total: 32
+Total: 31
 
 === Maccabi Haifa ===
 28/11/2026 15:00 | Bnei Sakhnin - M. Haifa | Israeli Premier League | 📺 Sport 3
@@ -129,7 +126,6 @@ Total: 32
 Total: 17
 
 === West Ham United ===
-24/11/2026 21:45 | Portsmouth FC - West Ham United | EFL Championship | 📺 טרם פורסם
 28/11/2026 17:00 | West Ham United - Stoke City | EFL Championship | 📺 טרם פורסם
 04/12/2026 22:00 | Sheffield United - West Ham United | EFL Championship | 📺 טרם פורסם
 08/12/2026 22:00 | West Ham United - Middlesbrough | EFL Championship | 📺 טרם פורסם
@@ -159,4 +155,4 @@ Total: 17
 20/04/2027 21:45 | Wolverhampton Wanderers - West Ham United | EFL Championship | 📺 טרם פורסם
 24/04/2027 17:00 | Middlesbrough - West Ham United | EFL Championship | 📺 טרם פורסם
 01/05/2027 14:30 | West Ham United - Portsmouth FC | EFL Championship | 📺 טרם פורסם
-Total: 30
+Total: 29
