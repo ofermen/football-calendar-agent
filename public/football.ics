@@ -6,21 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Selected Football Matches
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
-UID:premier-league|crystal-palace|real-sociedad-[el]-(2-1)|trqaqiekuu1kafnmljrqlr7b1a1laphpugyvo8wj@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261126T200000Z
-DTSTART:20261126T200000Z
-DTEND:20261126T220000Z
-SUMMARY:⚽ Crystal Palace – Real Sociedad [EL] (2-1)
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:israeli-premier-league|bnei-sakhnin|m.-haifa|rwdemacl1twfxxvvz8bgxsusz5gez9ofnqi7o2hx@maak-agenda.nl@football-calendar-agent
+UID:israeli-premier-league|bnei-sakhnin|m.-haifa-(1-0)|rwdemacl1twfxxvvz8bgxsusz5gez9ofnqi7o2hx@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261128T130000Z
 DTSTART:20261128T130000Z
 DTEND:20261128T150000Z
-SUMMARY:⚽ Bnei Sakhnin – M. Haifa
-DESCRIPTION:Israeli Premier League\\n📺 Sport 3\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
+SUMMARY:⚽ Bnei Sakhnin – M. Haifa (1-0)
+DESCRIPTION:Israeli Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

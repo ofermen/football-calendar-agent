@@ -1,5 +1,4 @@
 === Crystal Palace ===
-26/11/2026 22:00 | Crystal Palace - Real Sociedad [EL] (2-1) | Premier League | 📺 טרם פורסם
 29/11/2026 16:05 | Crystal Palace - Hull City | Premier League | 📺 טרם פורסם
 02/12/2026 21:30 | Chelsea - Crystal Palace | Premier League | 📺 טרם פורסם
 05/12/2026 17:00 | Aston Villa - Crystal Palace | Premier League | 📺 טרם פורסם
@@ -31,7 +30,7 @@
 15/05/2027 17:00 | Crystal Palace - Brighton & Hove Albion FC | Premier League | 📺 טרם פורסם
 23/05/2027 17:00 | Newcastle United - Crystal Palace | Premier League | 📺 טרם פורסם
 30/05/2027 18:00 | Crystal Palace - Leeds United | Premier League | 📺 טרם פורסם
-Total: 32
+Total: 31
 
 === FC Barcelona ===
 29/11/2026 17:15 | RC Deportivo - FC Barcelona | La Liga | 📺 טרם פורסם
@@ -106,7 +105,7 @@ Total: 3
 Total: 31
 
 === Maccabi Haifa ===
-28/11/2026 15:00 | Bnei Sakhnin - M. Haifa | Israeli Premier League | 📺 Sport 3
+28/11/2026 15:00 | Bnei Sakhnin - M. Haifa (1-0) | Israeli Premier League | 📺 טרם פורסם
 02/12/2026 20:30 | M. Haifa - Jerusalem | Israeli Premier League | 📺 טרם פורסם
 05/12/2026 19:30 | H. Haifa - M. Haifa | Israeli Premier League | 📺 טרם פורסם
 12/12/2026 17:30 | Hapoel Ramat Gan - M. Haifa | Israeli Premier League | 📺 טרם פורסם
