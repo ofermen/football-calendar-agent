@@ -6,51 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Selected Football Matches
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
-UID:israeli-premier-league|bnei-sakhnin|m.-haifa-(1-0)|rwdemacl1twfxxvvz8bgxsusz5gez9ofnqi7o2hx@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261128T130000Z
-DTSTART:20261128T130000Z
-DTEND:20261128T150000Z
-SUMMARY:⚽ Bnei Sakhnin – M. Haifa (1-0)
-DESCRIPTION:Israeli Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:efl-championship|west-ham-united|stoke-city|5lal2y2mz4jrlyukxrxzytdqwayb24nkfrfpzcry@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261128T150000Z
-DTSTART:20261128T150000Z
-DTEND:20261128T170000Z
-SUMMARY:⚽ West Ham United – Stoke City
-DESCRIPTION:EFL Championship\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:premier-league|everton|liverpool|skw7xeg7lnj8bpzkytqsvtcapf5qji2ifimyz4by@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261129T120000Z
-DTSTART:20261129T120000Z
-DTEND:20261129T140000Z
-SUMMARY:⚽ Everton – Liverpool
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:premier-league|crystal-palace|hull-city|8n4zkzfp6ax7lt0fsgdhubhouamegxc41fb8gzfu@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261129T140500Z
-DTSTART:20261129T140500Z
-DTEND:20261129T160500Z
-SUMMARY:⚽ Crystal Palace – Hull City
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:la-liga|rc-deportivo|fc-barcelona|mq1a8ywqfu4frpo88tlpdir7axcovjv9du9c587g@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261129T151500Z
-DTSTART:20261129T151500Z
-DTEND:20261129T171500Z
-SUMMARY:⚽ RC Deportivo – FC Barcelona
-DESCRIPTION:La Liga\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:israeli-premier-league|m.-haifa|jerusalem|gsfezzgaizt5htr1yav1ypbjgkvdestaermqr8bd@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261202T183000Z
 DTSTART:20261202T183000Z
@@ -92,7 +47,7 @@ DTSTAMP:20261204T200000Z
 DTSTART:20261204T200000Z
 DTEND:20261204T220000Z
 SUMMARY:⚽ Sheffield United – West Ham United
-DESCRIPTION:EFL Championship\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
+DESCRIPTION:EFL Championship\\n📺 Sport 1\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -110,7 +65,7 @@ DTSTAMP:20261205T150000Z
 DTSTART:20261205T150000Z
 DTEND:20261205T170000Z
 SUMMARY:⚽ Aston Villa – Crystal Palace
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
+DESCRIPTION:Premier League\\n📺 Sport 3\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -119,7 +74,7 @@ DTSTAMP:20261205T173000Z
 DTSTART:20261205T173000Z
 DTEND:20261205T193000Z
 SUMMARY:⚽ H. Haifa – M. Haifa
-DESCRIPTION:Israeli Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
+DESCRIPTION:Israeli Premier League\\n📺 Sport 2\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -258,21 +213,21 @@ DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:la-liga|fc-barcelona|real-sociedad|pn3tj0rzuvnwfjx4wz3yqhguuvgorxyq4e9jpwaq@maak-agenda.nl@football-calendar-agent
+DTSTAMP:20261219T200000Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:⚽ FC Barcelona – Real Sociedad
+DESCRIPTION:La Liga\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-league|sunderland|crystal-palace|9wtenkktngqlu6l8ieuxkttkjnkv5ifwpcfwgev7@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261220T140000Z
 DTSTART:20261220T140000Z
 DTEND:20261220T160000Z
 SUMMARY:⚽ Sunderland – Crystal Palace
 DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:la-liga|fc-barcelona|real-sociedad|pn3tj0rzuvnwfjx4wz3yqhguuvgorxyq4e9jpwaq@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261220T200000Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
-SUMMARY:⚽ FC Barcelona – Real Sociedad
-DESCRIPTION:La Liga\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
