@@ -6,42 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Selected Football Matches
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
-UID:israeli-premier-league|m.-haifa|jerusalem|gsfezzgaizt5htr1yav1ypbjgkvdestaermqr8bd@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261202T183000Z
-DTSTART:20261202T183000Z
-DTEND:20261202T203000Z
-SUMMARY:⚽ M. Haifa – Jerusalem
-DESCRIPTION:Israeli Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:premier-league|chelsea|crystal-palace|d2tcxtrmvsyv6my1ymyozsz3qdyfglbb75zndafi@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261202T193000Z
-DTSTART:20261202T193000Z
-DTEND:20261202T213000Z
-SUMMARY:⚽ Chelsea – Crystal Palace
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:premier-league|liverpool|sunderland|bszrybg1jftmaagcscv4vj50gxpiitn6yw0gtxer@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261202T193000Z
-DTSTART:20261202T193000Z
-DTEND:20261202T213000Z
-SUMMARY:⚽ Liverpool – Sunderland
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:la-liga|fc-barcelona|atlético-madrid|qb7pyj811uzmsq9nuczvztdqnb1bocrpegj54dhh@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261202T203000Z
-DTSTART:20261202T203000Z
-DTEND:20261202T223000Z
-SUMMARY:⚽ FC Barcelona – Atlético Madrid
-DESCRIPTION:La Liga\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:efl-championship|sheffield-united|west-ham-united|9qzto40n1ye8bc8mf0bjbd5jzrmnxfozw6ztvsr5@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261204T200000Z
 DTSTART:20261204T200000Z
@@ -92,7 +56,7 @@ DTSTAMP:20261208T200000Z
 DTSTART:20261208T200000Z
 DTEND:20261208T220000Z
 SUMMARY:⚽ West Ham United – Middlesbrough
-DESCRIPTION:EFL Championship\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
+DESCRIPTION:EFL Championship\\n📺 Sport 2\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
