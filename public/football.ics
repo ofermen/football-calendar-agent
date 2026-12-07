@@ -6,51 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Selected Football Matches
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
-UID:efl-championship|sheffield-united|west-ham-united|9qzto40n1ye8bc8mf0bjbd5jzrmnxfozw6ztvsr5@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261204T200000Z
-DTSTART:20261204T200000Z
-DTEND:20261204T220000Z
-SUMMARY:⚽ Sheffield United – West Ham United
-DESCRIPTION:EFL Championship\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:premier-league|chelsea|liverpool|gfyc0pkxugqllgalj2y5qztpzcugx1rhts6goy7z@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261205T123000Z
-DTSTART:20261205T123000Z
-DTEND:20261205T143000Z
-SUMMARY:⚽ Chelsea – Liverpool
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:premier-league|aston-villa|crystal-palace|vrrambtrmidckdaisd7yjgkushpfeuva4cdqtgvd@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261205T150000Z
-DTSTART:20261205T150000Z
-DTEND:20261205T170000Z
-SUMMARY:⚽ Aston Villa – Crystal Palace
-DESCRIPTION:Premier League\\n📺 Sport 3\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:israeli-premier-league|h.-haifa|m.-haifa|pq79wmbjbcybt0pheetmeck6wynvkmtm1t7p9alw@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261205T173000Z
-DTSTART:20261205T173000Z
-DTEND:20261205T193000Z
-SUMMARY:⚽ H. Haifa – M. Haifa
-DESCRIPTION:Israeli Premier League\\n📺 Sport 2\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:la-liga|fc-barcelona|celta-de-vigo|gduvrsp8v2h84fskehnlxyy10w3k5diojffvexcy@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261205T200000Z
-DTSTART:20261205T200000Z
-DTEND:20261205T220000Z
-SUMMARY:⚽ FC Barcelona – Celta de Vigo
-DESCRIPTION:La Liga\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:efl-championship|west-ham-united|middlesbrough|1xs1lciia3xkm4qulfoqy5rexezyzda0cyezcoan@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261208T200000Z
 DTSTART:20261208T200000Z
@@ -313,9 +268,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:la-liga|espanyol|fc-barcelona|vfrsngdgkzjow6hyaueoy8b8kbjfkdzedx02rqul@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20270103T200000Z
-DTSTART:20270103T200000Z
-DTEND:20270103T220000Z
+DTSTAMP:20270102T200000Z
+DTSTART:20270102T200000Z
+DTEND:20270102T220000Z
 SUMMARY:⚽ Espanyol – FC Barcelona
 DESCRIPTION:La Liga\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
 STATUS:CONFIRMED
