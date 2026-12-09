@@ -11,7 +11,7 @@ DTSTAMP:20261208T200000Z
 DTSTART:20261208T200000Z
 DTEND:20261208T220000Z
 SUMMARY:⚽ West Ham United – Middlesbrough
-DESCRIPTION:EFL Championship\\n📺 Sport 2\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
+DESCRIPTION:EFL Championship\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -47,7 +47,7 @@ DTSTAMP:20261210T174500Z
 DTSTART:20261210T174500Z
 DTEND:20261210T194500Z
 SUMMARY:⚽ Jagiellonia Białystok – Crystal Palace [EL]
-DESCRIPTION:UEFA Europa League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
+DESCRIPTION:UEFA Europa League\\n📺 Sport 2\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -93,6 +93,15 @@ DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
 SUMMARY:⚽ Crystal Palace – Manchester United
 DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-del-rey|real-zaragoza|fc-barcelona-[copa]|ujdlfbwpswciw2dsddgzc6igybpueeomekg896xh@maak-agenda.nl@football-calendar-agent
+DTSTAMP:20261215T200000Z
+DTSTART:20261215T200000Z
+DTEND:20261215T220000Z
+SUMMARY:⚽ Real Zaragoza – FC Barcelona [Copa]
+DESCRIPTION:Copa del Rey\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -300,6 +309,33 @@ DTSTART:20270109T000000Z
 DTEND:20270109T020000Z
 SUMMARY:⚽ Ironi Tiberias – M. Haifa
 DESCRIPTION:Israeli Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-cup|preston-north-end-fc|west-ham-united-[fa]|v0oo0l2ttb7aoejaf2btp3uiqzemmkjeekzarnet@maak-agenda.nl@football-calendar-agent
+DTSTAMP:20270109T150000Z
+DTSTART:20270109T150000Z
+DTEND:20270109T170000Z
+SUMMARY:⚽ Preston North End FC – West Ham United [FA]
+DESCRIPTION:FA Cup\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-cup|leeds-united|crystal-palace-[fa]|smc2xvnioiz1i7fb5gg1n4dc5uemxf6cvqvndgap@maak-agenda.nl@football-calendar-agent
+DTSTAMP:20270109T150000Z
+DTSTART:20270109T150000Z
+DTEND:20270109T170000Z
+SUMMARY:⚽ Leeds United – Crystal Palace [FA]
+DESCRIPTION:FA Cup\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fa-cup|nottingham-forest|liverpool-[fa]|zivrqdxakvtatsxpcyw5izzdopvofcafpsghkvqd@maak-agenda.nl@football-calendar-agent
+DTSTAMP:20270109T150000Z
+DTSTART:20270109T150000Z
+DTEND:20270109T170000Z
+SUMMARY:⚽ Nottingham Forest – Liverpool [FA]
+DESCRIPTION:FA Cup\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
