@@ -6,51 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Selected Football Matches
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
-UID:efl-championship|west-ham-united|middlesbrough|1xs1lciia3xkm4qulfoqy5rexezyzda0cyezcoan@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261208T200000Z
-DTSTART:20261208T200000Z
-DTEND:20261208T220000Z
-SUMMARY:⚽ West Ham United – Middlesbrough
-DESCRIPTION:EFL Championship\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:uefa-champions-league|fc-barcelona|manchester-city-[cl]|2nncphgg2objzd8xjym06garthwhc9nrasiwqfxs@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261208T200000Z
-DTSTART:20261208T200000Z
-DTEND:20261208T220000Z
-SUMMARY:⚽ FC Barcelona – Manchester City [CL]
-DESCRIPTION:UEFA Champions League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:uefa-champions-league|liverpool|fc-porto-[cl]|0vhzkbgcvmqn0s00e4sggw40g5vibuwbsod9b42v@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261209T200000Z
-DTSTART:20261209T200000Z
-DTEND:20261209T220000Z
-SUMMARY:⚽ Liverpool – FC Porto [CL]
-DESCRIPTION:UEFA Champions League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:uefa-europa-league|beer-sheva|juventus-[el]|youfczo5bvb5feghdfsavqrnqv7d0e5unoembs25@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261210T174500Z
-DTSTART:20261210T174500Z
-DTEND:20261210T194500Z
-SUMMARY:⚽ Beer Sheva – Juventus [EL]
-DESCRIPTION:UEFA Europa League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/beer-sheva.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:uefa-europa-league|jagiellonia-białystok|crystal-palace-[el]|nltkvc3tdmgp6k8qkiuntishrtbtegmjbwfwpc1x@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261210T174500Z
-DTSTART:20261210T174500Z
-DTEND:20261210T194500Z
-SUMMARY:⚽ Jagiellonia Białystok – Crystal Palace [EL]
-DESCRIPTION:UEFA Europa League\\n📺 Sport 2\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:efl-championship|west-ham-united|bristol-city-fc|txnkz9izfks26ayuvprz6nu2tmucu0xdhnx2ycjw@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261212T150000Z
 DTSTART:20261212T150000Z
@@ -74,7 +29,7 @@ DTSTAMP:20261212T153000Z
 DTSTART:20261212T153000Z
 DTEND:20261212T173000Z
 SUMMARY:⚽ Hapoel Ramat Gan – M. Haifa
-DESCRIPTION:Israeli Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
+DESCRIPTION:Israeli Premier League\\n📺 Sport 4\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -101,7 +56,7 @@ DTSTAMP:20261215T200000Z
 DTSTART:20261215T200000Z
 DTEND:20261215T220000Z
 SUMMARY:⚽ Real Zaragoza – FC Barcelona [Copa]
-DESCRIPTION:Copa del Rey\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
+DESCRIPTION:Copa del Rey\\n📺 Sport 4\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -110,7 +65,7 @@ DTSTAMP:20261216T193000Z
 DTSTART:20261216T193000Z
 DTEND:20261216T213000Z
 SUMMARY:⚽ Crystal Palace – Sunderland [LC]
-DESCRIPTION:League Cup\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
+DESCRIPTION:League Cup\\n📺 Sport 3\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -119,7 +74,7 @@ DTSTAMP:20261216T200000Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:⚽ Liverpool – AFC Bournemouth [LC]
-DESCRIPTION:League Cup\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
+DESCRIPTION:League Cup\\n📺 Sport 2\\nSource: https://ics.fixtur.es/v2/liverpool.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
