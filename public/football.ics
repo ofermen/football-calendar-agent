@@ -6,42 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Selected Football Matches
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
-UID:efl-championship|west-ham-united|bristol-city-fc|txnkz9izfks26ayuvprz6nu2tmucu0xdhnx2ycjw@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261212T150000Z
-DTSTART:20261212T150000Z
-DTEND:20261212T170000Z
-SUMMARY:⚽ West Ham United – Bristol City FC
-DESCRIPTION:EFL Championship\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:premier-league|liverpool|leeds-united|4h0tfnwd7spynbzboibbzuel0ricztx0cgeluh8b@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261212T150000Z
-DTSTART:20261212T150000Z
-DTEND:20261212T170000Z
-SUMMARY:⚽ Liverpool – Leeds United
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:israeli-premier-league|hapoel-ramat-gan|m.-haifa|zlywvv9ouwq4iykzb9d0a3mbwhr7hee4vpaegbub@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261212T153000Z
-DTSTART:20261212T153000Z
-DTEND:20261212T173000Z
-SUMMARY:⚽ Hapoel Ramat Gan – M. Haifa
-DESCRIPTION:Israeli Premier League\\n📺 Sport 4\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:la-liga|malaga|fc-barcelona|eeamugxhpfymtsemwrrn72x6tqj2z8gjwfi3tkzm@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261212T173000Z
-DTSTART:20261212T173000Z
-DTEND:20261212T193000Z
-SUMMARY:⚽ Malaga – FC Barcelona
-DESCRIPTION:La Liga\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:premier-league|crystal-palace|manchester-united|1xktfvim75pje9alrrwlamxbmjdw2eo0hytwiv5v@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261213T190000Z
 DTSTART:20261213T190000Z
@@ -286,9 +250,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-cup|nottingham-forest|liverpool-[fa]|zivrqdxakvtatsxpcyw5izzdopvofcafpsghkvqd@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20270109T150000Z
-DTSTART:20270109T150000Z
-DTEND:20270109T170000Z
+DTSTAMP:20270109T171500Z
+DTSTART:20270109T171500Z
+DTEND:20270109T191500Z
 SUMMARY:⚽ Nottingham Forest – Liverpool [FA]
 DESCRIPTION:FA Cup\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
 STATUS:CONFIRMED
