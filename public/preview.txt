@@ -1,7 +1,6 @@
 === Crystal Palace ===
-13/12/2026 21:00 | Crystal Palace - Manchester United | Premier League | 📺 טרם פורסם
 16/12/2026 21:30 | Crystal Palace - Sunderland [LC] | League Cup | 📺 Sport 3
-20/12/2026 16:00 | Sunderland - Crystal Palace | Premier League | 📺 טרם פורסם
+20/12/2026 16:00 | Sunderland - Crystal Palace | Premier League | 📺 Sport 1
 27/12/2026 21:00 | Crystal Palace - Arsenal | Premier League | 📺 טרם פורסם
 30/12/2026 21:30 | Crystal Palace - AFC Bournemouth | Premier League | 📺 טרם פורסם
 02/01/2027 17:00 | Brentford FC - Crystal Palace | Premier League | 📺 טרם פורסם
@@ -27,10 +26,10 @@
 15/05/2027 17:00 | Crystal Palace - Brighton & Hove Albion FC | Premier League | 📺 טרם פורסם
 23/05/2027 17:00 | Newcastle United - Crystal Palace | Premier League | 📺 טרם פורסם
 30/05/2027 18:00 | Crystal Palace - Leeds United | Premier League | 📺 טרם פורסם
-Total: 28
+Total: 27
 
 === FC Barcelona ===
-15/12/2026 22:00 | Real Zaragoza - FC Barcelona [Copa] | Copa del Rey | 📺 Sport 4
+15/12/2026 22:00 | Real Zaragoza - FC Barcelona [Copa] | Copa del Rey | 📺 טרם פורסם
 19/12/2026 22:00 | FC Barcelona - Real Sociedad | La Liga | 📺 טרם פורסם
 02/01/2027 22:00 | Espanyol - FC Barcelona | La Liga | 📺 טרם פורסם
 10/01/2027 22:00 | CA Osasuna - FC Barcelona | La Liga | 📺 טרם פורסם
@@ -109,7 +108,7 @@ Total: 27
 Total: 13
 
 === West Ham United ===
-19/12/2026 14:30 | Birmingham City - West Ham United | EFL Championship | 📺 טרם פורסם
+19/12/2026 14:30 | Birmingham City - West Ham United | EFL Championship | 📺 Sport 2
 26/12/2026 17:00 | West Ham United - Norwich City | EFL Championship | 📺 טרם פורסם
 29/12/2026 22:15 | Southampton - West Ham United | EFL Championship | 📺 טרם פורסם
 01/01/2027 17:00 | Bristol City FC - West Ham United | EFL Championship | 📺 טרם פורסם

@@ -6,21 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Selected Football Matches
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
-UID:premier-league|crystal-palace|manchester-united|1xktfvim75pje9alrrwlamxbmjdw2eo0hytwiv5v@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261213T190000Z
-DTSTART:20261213T190000Z
-DTEND:20261213T210000Z
-SUMMARY:⚽ Crystal Palace – Manchester United
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:copa-del-rey|real-zaragoza|fc-barcelona-[copa]|ujdlfbwpswciw2dsddgzc6igybpueeomekg896xh@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261215T200000Z
 DTSTART:20261215T200000Z
 DTEND:20261215T220000Z
 SUMMARY:⚽ Real Zaragoza – FC Barcelona [Copa]
-DESCRIPTION:Copa del Rey\\n📺 Sport 4\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
+DESCRIPTION:Copa del Rey\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -47,7 +38,7 @@ DTSTAMP:20261219T123000Z
 DTSTART:20261219T123000Z
 DTEND:20261219T143000Z
 SUMMARY:⚽ Birmingham City – West Ham United
-DESCRIPTION:EFL Championship\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
+DESCRIPTION:EFL Championship\\n📺 Sport 2\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -74,7 +65,7 @@ DTSTAMP:20261220T140000Z
 DTSTART:20261220T140000Z
 DTEND:20261220T160000Z
 SUMMARY:⚽ Sunderland – Crystal Palace
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
+DESCRIPTION:Premier League\\n📺 Sport 1\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
