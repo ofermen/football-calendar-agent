@@ -6,24 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Selected Football Matches
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
-UID:premier-league|crystal-palace|sunderland-[lc]|qetjooayz1z9dau6bkbaycwgxkdi0ljunqusnv4f@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261216T193000Z
-DTSTART:20261216T193000Z
-DTEND:20261216T213000Z
-SUMMARY:⚽ Crystal Palace – Sunderland [LC]
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:premier-league|liverpool|afc-bournemouth-[lc]|zsflavqhifhchwby1whp4lcgwyad7d4cpa5cuodi@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261216T200000Z
-DTSTART:20261216T200000Z
-DTEND:20261216T220000Z
-SUMMARY:⚽ Liverpool – AFC Bournemouth [LC]
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:efl-championship|birmingham-city|west-ham-united|wwyg4jamt7axycwy5e8dqxjk0gj6arqx6lg4hpt5@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261219T123000Z
 DTSTART:20261219T123000Z
@@ -65,7 +47,7 @@ DTSTAMP:20261221T183000Z
 DTSTART:20261221T183000Z
 DTEND:20261221T203000Z
 SUMMARY:⚽ M. Haifa – M. Tel Aviv
-DESCRIPTION:Israeli Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
+DESCRIPTION:Israeli Premier League\\n📺 5Sport\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -246,6 +228,15 @@ DTSTART:20270110T200000Z
 DTEND:20270110T220000Z
 SUMMARY:⚽ CA Osasuna – FC Barcelona
 DESCRIPTION:La Liga\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:league-cup|liverpool|crystal-palace-[lc]|nhmiela3a9vxxa6gyynnhajipnwkptfhdfwn7pyu@maak-agenda.nl@football-calendar-agent
+DTSTAMP:20270112T100000Z
+DTSTART:20270112T100000Z
+DTEND:20270112T120000Z
+SUMMARY:⚽ Liverpool – Crystal Palace [LC]
+DESCRIPTION:League Cup\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -453,6 +444,15 @@ DTSTART:20270131T200000Z
 DTEND:20270131T220000Z
 SUMMARY:⚽ FC Barcelona – Valencia
 DESCRIPTION:La Liga\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:league-cup|crystal-palace|liverpool-[lc]|ydmo76ysjydxqi2izu6rz7lop4dpuklgwcjspmrl@maak-agenda.nl@football-calendar-agent
+DTSTAMP:20270202T100000Z
+DTSTART:20270202T100000Z
+DTEND:20270202T120000Z
+SUMMARY:⚽ Crystal Palace – Liverpool [LC]
+DESCRIPTION:League Cup\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
