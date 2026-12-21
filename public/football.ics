@@ -6,39 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Selected Football Matches
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
-UID:efl-championship|birmingham-city|west-ham-united|wwyg4jamt7axycwy5e8dqxjk0gj6arqx6lg4hpt5@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261219T123000Z
-DTSTART:20261219T123000Z
-DTEND:20261219T143000Z
-SUMMARY:⚽ Birmingham City – West Ham United
-DESCRIPTION:EFL Championship\\n📺 Sport 2\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:premier-league|liverpool|tottenham-hotspur|o7y6mmummsr8dr2anwuoi9xj3xrgdnksjk4j33lc@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261219T173000Z
-DTSTART:20261219T173000Z
-DTEND:20261219T193000Z
-SUMMARY:⚽ Liverpool – Tottenham Hotspur
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:la-liga|fc-barcelona|real-sociedad|pn3tj0rzuvnwfjx4wz3yqhguuvgorxyq4e9jpwaq@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261219T200000Z
-DTSTART:20261219T200000Z
-DTEND:20261219T220000Z
-SUMMARY:⚽ FC Barcelona – Real Sociedad
-DESCRIPTION:La Liga\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:premier-league|sunderland|crystal-palace|9wtenkktngqlu6l8ieuxkttkjnkv5ifwpcfwgev7@maak-agenda.nl@football-calendar-agent
+UID:premier-league|sunderland|crystal-palace-(2-2)|9wtenkktngqlu6l8ieuxkttkjnkv5ifwpcfwgev7@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261220T140000Z
 DTSTART:20261220T140000Z
 DTEND:20261220T160000Z
-SUMMARY:⚽ Sunderland – Crystal Palace
-DESCRIPTION:Premier League\\n📺 Sport 1\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
+SUMMARY:⚽ Sunderland – Crystal Palace (2-2)
+DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -65,7 +38,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261226T153000Z
 DTEND:20261226T173000Z
 SUMMARY:⚽ M. Haifa – Hapoel Ra'anana
-DESCRIPTION:Israel State Cup\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
+DESCRIPTION:Israel State Cup\\n📺 5Sport\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -174,6 +147,15 @@ DTSTART:20270105T201500Z
 DTEND:20270105T221500Z
 SUMMARY:⚽ Sunderland – Liverpool
 DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-del-rey|real-sporting-de-gijon|fc-barcelona-[copa]|dinrfpbbwdoy4q0lsnvtj2b5r4vlzf8lfzhuwh1t@maak-agenda.nl@football-calendar-agent
+DTSTAMP:20270106T100000Z
+DTSTART:20270106T100000Z
+DTEND:20270106T120000Z
+SUMMARY:⚽ Real Sporting de Gijon – FC Barcelona [Copa]
+DESCRIPTION:Copa del Rey\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
