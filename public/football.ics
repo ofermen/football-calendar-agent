@@ -6,24 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Selected Football Matches
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
-UID:premier-league|sunderland|crystal-palace-(2-2)|9wtenkktngqlu6l8ieuxkttkjnkv5ifwpcfwgev7@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261220T140000Z
-DTSTART:20261220T140000Z
-DTEND:20261220T160000Z
-SUMMARY:⚽ Sunderland – Crystal Palace (2-2)
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:israeli-premier-league|m.-haifa|m.-tel-aviv|hjzhrj4qsiomzfn0yc3hevma9xxm9vntqwalxnlb@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261221T183000Z
-DTSTART:20261221T183000Z
-DTEND:20261221T203000Z
-SUMMARY:⚽ M. Haifa – M. Tel Aviv
-DESCRIPTION:Israeli Premier League\\n📺 5Sport\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:efl-championship|west-ham-united|norwich-city|8yptcsjjq9ooecg7837mtckspmneaypiawpgg6ak@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261226T150000Z
 DTSTART:20261226T150000Z
@@ -150,21 +132,21 @@ DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:copa-del-rey|real-sporting-de-gijon|fc-barcelona-[copa]|dinrfpbbwdoy4q0lsnvtj2b5r4vlzf8lfzhuwh1t@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20270106T100000Z
-DTSTART:20270106T100000Z
-DTEND:20270106T120000Z
-SUMMARY:⚽ Real Sporting de Gijon – FC Barcelona [Copa]
-DESCRIPTION:Copa del Rey\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:premier-league|crystal-palace|chelsea|mucmbfcqm6r1rdrbflxez5pzkltp3vtvlawqutlk@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20270106T193000Z
 DTSTART:20270106T193000Z
 DTEND:20270106T213000Z
 SUMMARY:⚽ Crystal Palace – Chelsea
 DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-del-rey|real-sporting-de-gijon|fc-barcelona-[copa]|dinrfpbbwdoy4q0lsnvtj2b5r4vlzf8lfzhuwh1t@maak-agenda.nl@football-calendar-agent
+DTSTAMP:20270107T200000Z
+DTSTART:20270107T200000Z
+DTEND:20270107T220000Z
+SUMMARY:⚽ Real Sporting de Gijon – FC Barcelona [Copa]
+DESCRIPTION:Copa del Rey\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -484,9 +466,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-league|crystal-palace|brentford-fc|brsanlftcuxgwicpaw7rzq9zbbceg4pjhrbfhkg3@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20270210T200000Z
-DTSTART:20270210T200000Z
-DTEND:20270210T220000Z
+DTSTAMP:20270209T193000Z
+DTSTART:20270209T193000Z
+DTEND:20270209T213000Z
 SUMMARY:⚽ Crystal Palace – Brentford FC
 DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
 STATUS:CONFIRMED

@@ -1,5 +1,4 @@
 === Crystal Palace ===
-20/12/2026 16:00 | Sunderland - Crystal Palace (2-2) | Premier League | 📺 טרם פורסם
 27/12/2026 21:00 | Crystal Palace - Arsenal | Premier League | 📺 טרם פורסם
 30/12/2026 21:30 | Crystal Palace - AFC Bournemouth | Premier League | 📺 טרם פורסם
 02/01/2027 17:00 | Brentford FC - Crystal Palace | Premier League | 📺 טרם פורסם
@@ -13,7 +12,7 @@
 31/01/2027 16:00 | Hull City - Crystal Palace | Premier League | 📺 טרם פורסם
 02/02/2027 12:00 | Crystal Palace - Liverpool [LC] | League Cup | 📺 טרם פורסם
 06/02/2027 17:00 | Crystal Palace - Coventry City | Premier League | 📺 טרם פורסם
-10/02/2027 22:00 | Crystal Palace - Brentford FC | Premier League | 📺 טרם פורסם
+09/02/2027 21:30 | Crystal Palace - Brentford FC | Premier League | 📺 טרם פורסם
 20/02/2027 17:00 | AFC Bournemouth - Crystal Palace | Premier League | 📺 טרם פורסם
 27/02/2027 17:00 | Crystal Palace - Sunderland | Premier League | 📺 טרם פורסם
 03/03/2027 22:00 | Arsenal - Crystal Palace | Premier League | 📺 טרם פורסם
@@ -27,11 +26,11 @@
 15/05/2027 17:00 | Crystal Palace - Brighton & Hove Albion FC | Premier League | 📺 טרם פורסם
 23/05/2027 17:00 | Newcastle United - Crystal Palace | Premier League | 📺 טרם פורסם
 30/05/2027 18:00 | Crystal Palace - Leeds United | Premier League | 📺 טרם פורסם
-Total: 28
+Total: 27
 
 === FC Barcelona ===
 02/01/2027 22:00 | Espanyol - FC Barcelona | La Liga | 📺 טרם פורסם
-06/01/2027 12:00 | Real Sporting de Gijon - FC Barcelona [Copa] | Copa del Rey | 📺 טרם פורסם
+07/01/2027 22:00 | Real Sporting de Gijon - FC Barcelona [Copa] | Copa del Rey | 📺 טרם פורסם
 10/01/2027 22:00 | CA Osasuna - FC Barcelona | La Liga | 📺 טרם פורסם
 17/01/2027 22:00 | FC Barcelona - Elche CF | La Liga | 📺 טרם פורסם
 20/01/2027 22:00 | Sporting Portugal - FC Barcelona [CL] | UEFA Champions League | 📺 טרם פורסם
@@ -92,7 +91,6 @@ Total: 2
 Total: 27
 
 === Maccabi Haifa ===
-21/12/2026 20:30 | M. Haifa - M. Tel Aviv | Israeli Premier League | 📺 5Sport
 26/12/2026 17:30 | M. Haifa - Hapoel Ra'anana | Israel State Cup | 📺 5Sport
 29/12/2026 19:45 | Hapoel Petah Tikva - M. Haifa | Israeli Premier League | 📺 טרם פורסם
 02/01/2027 15:00 | M. Haifa - Shmona | Israeli Premier League | 📺 טרם פורסם
@@ -105,7 +103,7 @@ Total: 27
 20/02/2027 02:00 | M. Haifa - Bnei Sakhnin | Israeli Premier League | 📺 טרם פורסם
 27/02/2027 02:00 | Jerusalem - M. Haifa | Israeli Premier League | 📺 טרם פורסם
 06/03/2027 02:00 | M. Haifa - H. Haifa | Israeli Premier League | 📺 טרם פורסם
-Total: 13
+Total: 12
 
 === West Ham United ===
 26/12/2026 17:00 | West Ham United - Norwich City | EFL Championship | 📺 טרם פורסם
