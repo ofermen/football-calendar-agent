@@ -47,7 +47,7 @@ DTSTAMP:20261229T174500Z
 DTSTART:20261229T174500Z
 DTEND:20261229T194500Z
 SUMMARY:⚽ Hapoel Petah Tikva – M. Haifa
-DESCRIPTION:Israeli Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
+DESCRIPTION:Israeli Premier League\\n📺 Sport 1\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -56,7 +56,7 @@ DTSTAMP:20261229T201500Z
 DTSTART:20261229T201500Z
 DTEND:20261229T221500Z
 SUMMARY:⚽ Southampton – West Ham United
-DESCRIPTION:EFL Championship\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
+DESCRIPTION:EFL Championship\\n📺 Sport 1\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -196,9 +196,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:league-cup|liverpool|crystal-palace-[lc]|nhmiela3a9vxxa6gyynnhajipnwkptfhdfwn7pyu@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20270112T100000Z
-DTSTART:20270112T100000Z
-DTEND:20270112T120000Z
+DTSTAMP:20270113T200000Z
+DTSTART:20270113T200000Z
+DTEND:20270113T220000Z
 SUMMARY:⚽ Liverpool – Crystal Palace [LC]
 DESCRIPTION:League Cup\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
 STATUS:CONFIRMED
@@ -411,21 +411,21 @@ DESCRIPTION:La Liga\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:league-cup|crystal-palace|liverpool-[lc]|ydmo76ysjydxqi2izu6rz7lop4dpuklgwcjspmrl@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20270202T100000Z
-DTSTART:20270202T100000Z
-DTEND:20270202T120000Z
-SUMMARY:⚽ Crystal Palace – Liverpool [LC]
-DESCRIPTION:League Cup\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:la-liga|fc-barcelona|atlético-madrid|dz7dudzyqetl76nvvavsqr9nkuuubspidnnvuaft@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20270202T190000Z
 DTSTART:20270202T190000Z
 DTEND:20270202T210000Z
 SUMMARY:⚽ FC Barcelona – Atlético Madrid
 DESCRIPTION:La Liga\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:league-cup|crystal-palace|liverpool-[lc]|ydmo76ysjydxqi2izu6rz7lop4dpuklgwcjspmrl@maak-agenda.nl@football-calendar-agent
+DTSTAMP:20270203T200000Z
+DTSTART:20270203T200000Z
+DTEND:20270203T220000Z
+SUMMARY:⚽ Crystal Palace – Liverpool [LC]
+DESCRIPTION:League Cup\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -457,9 +457,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-league|arsenal|liverpool|hqeutkbr2v98updazcbikyw19e90lw52bzy37gtt@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20270206T150000Z
-DTSTART:20270206T150000Z
-DTEND:20270206T170000Z
+DTSTAMP:20270207T163000Z
+DTSTART:20270207T163000Z
+DTEND:20270207T183000Z
 SUMMARY:⚽ Arsenal – Liverpool
 DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
 STATUS:CONFIRMED
@@ -475,9 +475,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-league|coventry-city|liverpool|md8v2qmoged3zro6pcosk6digqqzjdlk9jzgyj6x@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20270210T200000Z
-DTSTART:20270210T200000Z
-DTEND:20270210T220000Z
+DTSTAMP:20270210T193000Z
+DTSTART:20270210T193000Z
+DTEND:20270210T213000Z
 SUMMARY:⚽ Coventry City – Liverpool
 DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
 STATUS:CONFIRMED
@@ -537,21 +537,21 @@ DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:premier-league|liverpool|hull-city|gaeyi86iwqhmldve9jaroemy2dot01w8babypvkc@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20270220T150000Z
-DTSTART:20270220T150000Z
-DTEND:20270220T170000Z
-SUMMARY:⚽ Liverpool – Hull City
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:efl-championship|west-ham-united|millwall-fc|rdgzdd9yskdr1cwgycmz4epw7gl8kaaiwogxinii@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20270221T120000Z
 DTSTART:20270221T120000Z
 DTEND:20270221T140000Z
 SUMMARY:⚽ West Ham United – Millwall FC
 DESCRIPTION:EFL Championship\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league|liverpool|hull-city|gaeyi86iwqhmldve9jaroemy2dot01w8babypvkc@maak-agenda.nl@football-calendar-agent
+DTSTAMP:20270221T140000Z
+DTSTART:20270221T140000Z
+DTEND:20270221T160000Z
+SUMMARY:⚽ Liverpool – Hull City
+DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -592,9 +592,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-league|tottenham-hotspur|liverpool|uqti4nhrrjdh2ax92tlsi6nkprbezbcyp7lrtdep@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20270227T150000Z
-DTSTART:20270227T150000Z
-DTEND:20270227T170000Z
+DTSTAMP:20270227T173000Z
+DTSTART:20270227T173000Z
+DTEND:20270227T193000Z
 SUMMARY:⚽ Tottenham Hotspur – Liverpool
 DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
 STATUS:CONFIRMED
