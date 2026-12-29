@@ -6,42 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Selected Football Matches
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
-UID:efl-championship|west-ham-united|norwich-city|8yptcsjjq9ooecg7837mtckspmneaypiawpgg6ak@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261226T150000Z
-DTSTART:20261226T150000Z
-DTEND:20261226T170000Z
-SUMMARY:⚽ West Ham United – Norwich City
-DESCRIPTION:EFL Championship\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:israel-state-cup|m.-haifa|hapoel-ra'anana-(2-0)|kayiu3nyuzua16uhiuk9kzarsl9qosay2xu2ql3t@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261226T153000Z
-DTSTART:20261226T153000Z
-DTEND:20261226T173000Z
-SUMMARY:⚽ M. Haifa – Hapoel Ra'anana (2-0)
-DESCRIPTION:Israel State Cup\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:premier-league|hull-city|liverpool|mwwdoccdtqmtto96gwx0okhy8gqlt6jwwmnjuo4c@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261226T173000Z
-DTSTART:20261226T173000Z
-DTEND:20261226T193000Z
-SUMMARY:⚽ Hull City – Liverpool
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:premier-league|crystal-palace|arsenal|ztzlslucajhea7x4bedrwm1e74jfhdrxbgbgacvg@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261227T190000Z
-DTSTART:20261227T190000Z
-DTEND:20261227T210000Z
-SUMMARY:⚽ Crystal Palace – Arsenal
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:israeli-premier-league|hapoel-petah-tikva|m.-haifa|zrtiiflled3k9o0xkx7jlzwir85tnjcqzi0thn4k@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261229T174500Z
 DTSTART:20261229T174500Z
