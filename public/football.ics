@@ -6,24 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Selected Football Matches
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
-UID:israeli-premier-league|hapoel-petah-tikva|m.-haifa|zrtiiflled3k9o0xkx7jlzwir85tnjcqzi0thn4k@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261229T174500Z
-DTSTART:20261229T174500Z
-DTEND:20261229T194500Z
-SUMMARY:⚽ Hapoel Petah Tikva – M. Haifa
-DESCRIPTION:Israeli Premier League\\n📺 Sport 1\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:efl-championship|southampton|west-ham-united|dnddq1e351wzodrgnhdgmliifjvixtfof43rqn79@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261229T201500Z
-DTSTART:20261229T201500Z
-DTEND:20261229T221500Z
-SUMMARY:⚽ Southampton – West Ham United
-DESCRIPTION:EFL Championship\\n📺 Sport 1\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:premier-league|crystal-palace|afc-bournemouth|qlsja5m09uhrwh8mp0riiaejpobhgbgmmfqniutk@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20261230T193000Z
 DTSTART:20261230T193000Z
@@ -115,9 +97,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:israeli-premier-league|ironi-tiberias|m.-haifa|tuqzr7imk8aqxfncschqadkxpatokyquyh1swlaz@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20270109T000000Z
-DTSTART:20270109T000000Z
-DTEND:20270109T020000Z
+DTSTAMP:20270109T130000Z
+DTSTART:20270109T130000Z
+DTEND:20270109T150000Z
 SUMMARY:⚽ Ironi Tiberias – M. Haifa
 DESCRIPTION:Israeli Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
 STATUS:CONFIRMED
@@ -168,21 +150,21 @@ DESCRIPTION:League Cup\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:israel-state-cup|hapoel-katamon|m.-haifa|cvjsjblfb3stssza7joaqixdnjmvsis2b7l2w1sv@maak-agenda.nl@football-calendar-agent
+DTSTAMP:20270114T180000Z
+DTSTART:20270114T180000Z
+DTEND:20270114T200000Z
+SUMMARY:⚽ Hapoel Katamon – M. Haifa
+DESCRIPTION:Israel State Cup\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:efl-championship|west-ham-united|swansea-city|ofi83cg7fhm9ijrsvyfpy10fyziqbw8vhzwxl8ux@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20270115T200000Z
 DTSTART:20270115T200000Z
 DTEND:20270115T220000Z
 SUMMARY:⚽ West Ham United – Swansea City
 DESCRIPTION:EFL Championship\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:israeli-premier-league|m.-haifa|hapoel-katamon|lxtxjbr6i17xbrpvttynbqkfzeq8jtubvhhp9vzo@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20270116T000000Z
-DTSTART:20270116T000000Z
-DTEND:20270116T020000Z
-SUMMARY:⚽ M. Haifa – Hapoel Katamon
-DESCRIPTION:Israeli Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -196,11 +178,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:la-liga|fc-barcelona|elche-cf|k5vff0pzklolzx0hpoww0dus0xyqvtcnafpqzchv@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20270117T200000Z
-DTSTART:20270117T200000Z
-DTEND:20270117T220000Z
+DTSTAMP:20270117T151500Z
+DTSTART:20270117T151500Z
+DTEND:20270117T171500Z
 SUMMARY:⚽ FC Barcelona – Elche CF
 DESCRIPTION:La Liga\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/fc-barcelona.ics
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:israeli-premier-league|m.-haifa|hapoel-katamon|lxtxjbr6i17xbrpvttynbqkfzeq8jtubvhhp9vzo@maak-agenda.nl@football-calendar-agent
+DTSTAMP:20270118T183000Z
+DTSTART:20270118T183000Z
+DTEND:20270118T203000Z
+SUMMARY:⚽ M. Haifa – Hapoel Katamon
+DESCRIPTION:Israeli Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -240,21 +231,21 @@ DESCRIPTION:UEFA Europa League\\n📺 טרם פורסם\\nSource: https://ics.fi
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:israeli-premier-league|m.-haifa|maccabi-petah-tikva|ne966jx0bhqewguly83yisoldrcxlb5j2aupw4ic@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20270123T000000Z
-DTSTART:20270123T000000Z
-DTEND:20270123T020000Z
-SUMMARY:⚽ M. Haifa – Maccabi Petah Tikva
-DESCRIPTION:Israeli Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:efl-championship|west-bromwich-albion|west-ham-united|bpoprsfe34td1ss7ntugj822otjy4wiqz0xxdqkd@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20270123T123000Z
 DTSTART:20270123T123000Z
 DTEND:20270123T143000Z
 SUMMARY:⚽ West Bromwich Albion – West Ham United
 DESCRIPTION:EFL Championship\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/west-ham-united.ics
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:israeli-premier-league|m.-haifa|maccabi-petah-tikva|ne966jx0bhqewguly83yisoldrcxlb5j2aupw4ic@maak-agenda.nl@football-calendar-agent
+DTSTAMP:20270123T153000Z
+DTSTART:20270123T153000Z
+DTEND:20270123T173000Z
+SUMMARY:⚽ M. Haifa – Maccabi Petah Tikva
+DESCRIPTION:Israeli Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/m-haifa.ics
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

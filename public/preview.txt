@@ -31,7 +31,7 @@ Total: 26
 02/01/2027 22:00 | Espanyol - FC Barcelona | La Liga | 📺 טרם פורסם
 07/01/2027 22:00 | Real Sporting de Gijon - FC Barcelona [Copa] | Copa del Rey | 📺 טרם פורסם
 10/01/2027 22:00 | CA Osasuna - FC Barcelona | La Liga | 📺 טרם פורסם
-17/01/2027 22:00 | FC Barcelona - Elche CF | La Liga | 📺 טרם פורסם
+17/01/2027 17:15 | FC Barcelona - Elche CF | La Liga | 📺 טרם פורסם
 20/01/2027 22:00 | Sporting Portugal - FC Barcelona [CL] | UEFA Champions League | 📺 טרם פורסם
 24/01/2027 22:00 | Deportivo Alavés - FC Barcelona | La Liga | 📺 טרם פורסם
 27/01/2027 22:00 | FC Barcelona - Como [CL] | UEFA Champions League | 📺 טרם פורסם
@@ -89,11 +89,11 @@ Total: 2
 Total: 26
 
 === Maccabi Haifa ===
-29/12/2026 19:45 | Hapoel Petah Tikva - M. Haifa | Israeli Premier League | 📺 Sport 1
 02/01/2027 15:00 | M. Haifa - Shmona | Israeli Premier League | 📺 טרם פורסם
-09/01/2027 02:00 | Ironi Tiberias - M. Haifa | Israeli Premier League | 📺 טרם פורסם
-16/01/2027 02:00 | M. Haifa - Hapoel Katamon | Israeli Premier League | 📺 טרם פורסם
-23/01/2027 02:00 | M. Haifa - Maccabi Petah Tikva | Israeli Premier League | 📺 טרם פורסם
+09/01/2027 15:00 | Ironi Tiberias - M. Haifa | Israeli Premier League | 📺 טרם פורסם
+14/01/2027 20:00 | Hapoel Katamon - M. Haifa | Israel State Cup | 📺 טרם פורסם
+18/01/2027 20:30 | M. Haifa - Hapoel Katamon | Israeli Premier League | 📺 טרם פורסם
+23/01/2027 17:30 | M. Haifa - Maccabi Petah Tikva | Israeli Premier League | 📺 טרם פורסם
 30/01/2027 02:00 | Beer Sheva - M. Haifa | Israeli Premier League | 📺 טרם פורסם
 06/02/2027 02:00 | M. Haifa - H. Tel Aviv | Israeli Premier League | 📺 טרם פורסם
 13/02/2027 02:00 | Netanya - M. Haifa | Israeli Premier League | 📺 טרם פורסם
@@ -103,7 +103,6 @@ Total: 26
 Total: 11
 
 === West Ham United ===
-29/12/2026 22:15 | Southampton - West Ham United | EFL Championship | 📺 Sport 1
 01/01/2027 17:00 | Bristol City FC - West Ham United | EFL Championship | 📺 טרם פורסם
 10/01/2027 16:30 | Preston North End FC - West Ham United [FA] | FA Cup | 📺 טרם פורסם
 15/01/2027 22:00 | West Ham United - Swansea City | EFL Championship | 📺 טרם פורסם
@@ -127,4 +126,4 @@ Total: 11
 20/04/2027 21:45 | Wolverhampton Wanderers - West Ham United | EFL Championship | 📺 טרם פורסם
 24/04/2027 17:00 | Middlesbrough - West Ham United | EFL Championship | 📺 טרם פורסם
 01/05/2027 14:30 | West Ham United - Portsmouth FC | EFL Championship | 📺 טרם פורסם
-Total: 24
+Total: 23
