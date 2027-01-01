@@ -1,5 +1,4 @@
 === Crystal Palace ===
-30/12/2026 21:30 | Crystal Palace - AFC Bournemouth | Premier League | 📺 טרם פורסם
 02/01/2027 17:00 | Brentford FC - Crystal Palace | Premier League | 📺 טרם פורסם
 06/01/2027 21:30 | Crystal Palace - Chelsea | Premier League | 📺 טרם פורסם
 09/01/2027 19:45 | Leeds United - Crystal Palace [FA] | FA Cup | 📺 טרם פורסם
@@ -25,7 +24,7 @@
 15/05/2027 17:00 | Crystal Palace - Brighton & Hove Albion FC | Premier League | 📺 טרם פורסם
 23/05/2027 17:00 | Newcastle United - Crystal Palace | Premier League | 📺 טרם פורסם
 30/05/2027 18:00 | Crystal Palace - Leeds United | Premier League | 📺 טרם פורסם
-Total: 26
+Total: 25
 
 === FC Barcelona ===
 02/01/2027 22:00 | Espanyol - FC Barcelona | La Liga | 📺 טרם פורסם
@@ -60,7 +59,6 @@ Total: 24
 Total: 2
 
 === Liverpool ===
-30/12/2026 22:15 | Aston Villa - Liverpool | Premier League | 📺 טרם פורסם
 02/01/2027 17:00 | Liverpool - Coventry City | Premier League | 📺 טרם פורסם
 05/01/2027 22:15 | Sunderland - Liverpool | Premier League | 📺 טרם פורסם
 09/01/2027 19:15 | Nottingham Forest - Liverpool [FA] | FA Cup | 📺 טרם פורסם
@@ -86,7 +84,7 @@ Total: 2
 15/05/2027 17:00 | Liverpool - Brentford FC | Premier League | 📺 טרם פורסם
 23/05/2027 17:00 | Brighton & Hove Albion FC - Liverpool | Premier League | 📺 טרם פורסם
 30/05/2027 18:00 | Liverpool - AFC Bournemouth | Premier League | 📺 טרם פורסם
-Total: 26
+Total: 25
 
 === Maccabi Haifa ===
 02/01/2027 15:00 | M. Haifa - Shmona | Israeli Premier League | 📺 טרם פורסם

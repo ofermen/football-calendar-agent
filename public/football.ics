@@ -6,24 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Selected Football Matches
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
-UID:premier-league|crystal-palace|afc-bournemouth|qlsja5m09uhrwh8mp0riiaejpobhgbgmmfqniutk@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261230T193000Z
-DTSTART:20261230T193000Z
-DTEND:20261230T213000Z
-SUMMARY:⚽ Crystal Palace – AFC Bournemouth
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/crystal-palace.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:premier-league|aston-villa|liverpool|k5pf6w5ef4qbwnhiu2doxxibo1pam2hn2qoqnh09@maak-agenda.nl@football-calendar-agent
-DTSTAMP:20261230T201500Z
-DTSTART:20261230T201500Z
-DTEND:20261230T221500Z
-SUMMARY:⚽ Aston Villa – Liverpool
-DESCRIPTION:Premier League\\n📺 טרם פורסם\\nSource: https://ics.fixtur.es/v2/liverpool.ics
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:efl-championship|bristol-city-fc|west-ham-united|jnl1xryvdczxz9askvnzrxz7e2yfweasnrupys1h@maak-agenda.nl@football-calendar-agent
 DTSTAMP:20270101T150000Z
 DTSTART:20270101T150000Z
